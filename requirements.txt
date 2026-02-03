@@ -1,0 +1,6 @@
+Flask==3.1.2
+python-dotenv==1.2.1
+elevenlabs==2.33.1
+werkzeug==3.1.5
+ffprobe-python
+ffmpeg-python==0.2.0
